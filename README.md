@@ -183,4 +183,4 @@ Through this project, I aim to gain practical experience in:
 
 ---
 
-**SupportIQ – Making Customer Support Smarter with AI.**
+**SupportIQ – Making Customer Support Smarter with Artificial Intelligence**
