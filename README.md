@@ -184,3 +184,115 @@ Through this project, I aim to gain practical experience in:
 ---
 
 **SupportIQ – Making Customer Support Smarter with Artificial Intelligence**
+
+              SUPPORTIQ
+ AI-Powered Customer Support Intelligence System
+                       |
+                       ▼
+          PHASE 1: DATASET COLLECTION
+                       |
+          Download Bitext Customer Support
+                  Dataset
+                       |
+                       ▼
+          PHASE 2: EXPLORATORY DATA ANALYSIS
+                       |
+          • Dataset shape and columns
+          • Missing value analysis
+          • Duplicate message analysis
+          • Category distribution
+          • Message length analysis
+                       |
+                       ▼
+          PHASE 3: TEXT PREPROCESSING
+                       |
+                 Raw Messages
+                       |
+                       ▼
+               Text Lowercasing
+                       |
+                       ▼
+                 Text Cleaning
+                       |
+                       ▼
+                 Tokenization
+                       |
+                       ▼
+               Stopword Removal
+                       |
+                       ▼
+                   Stemming
+                       |
+                       ▼
+                Lemmatization
+                       |
+                       ▼
+             Processed Text Data
+                       |
+                       ▼
+          PHASE 4: DATASET SPLITTING
+                       |
+                GroupShuffleSplit
+                       |
+              ┌────────┴────────┐
+              ▼                 ▼
+         Training Data      Testing Data
+              |                 |
+              └────────┬────────┘
+                       |
+                       ▼
+          PHASE 5: FEATURE EXTRACTION
+                       |
+                  TF-IDF
+                       |
+                Convert Text into
+                Numerical Vectors
+                       |
+                       ▼
+          PHASE 6: MODEL TRAINING
+                       |
+          ┌────────────┼────────────┐
+          ▼            ▼            ▼
+      Logistic      Naive Bayes   Linear SVM
+     Regression
+          |            |            |
+          └────────────┼────────────┘
+                       |
+                       ▼
+              Model Comparison
+                       |
+                       ▼
+          Best Model: Logistic Regression
+                       |
+                       ▼
+          PHASE 7: MODEL EVALUATION
+                       |
+               • Accuracy
+               • Precision
+               • Recall
+               • F1 Score
+               • Classification Report
+               • Confusion Matrix
+                       |
+                       ▼
+          PHASE 8: MODEL DEPLOYMENT
+                       |
+              Save Model Files
+                       |
+              • supportiq_model.pkl
+              • supportiq_tfidf.pkl
+                       |
+                       ▼
+              STREAMLIT APPLICATION
+                       |
+          ┌────────────┼─────────────┐
+          ▼            ▼             ▼
+     Individual     Batch CSV     Analytics
+     Prediction    Prediction     Dashboard
+          |            |             |
+          ▼            ▼             ▼
+      Category     Download       Pie Chart
+      Prediction   Predictions    Bar Chart
+                       |
+                       ▼
+                SUPPORTIQ APP
