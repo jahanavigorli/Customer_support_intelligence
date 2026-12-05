@@ -224,13 +224,13 @@ Through this project, I aim to gain practical experience in:
                    Stemming
                        |
                        ▼
-                Lemmatization
+                  Lemmatization
                        |
                        ▼
-             Processed Text Data
+               Processed Text Data
                        |
                        ▼
-          PHASE 4: DATASET SPLITTING
+            PHASE 4: DATASET SPLITTING
                        |
                 GroupShuffleSplit
                        |
@@ -241,15 +241,15 @@ Through this project, I aim to gain practical experience in:
               └────────┬────────┘
                        |
                        ▼
-          PHASE 5: FEATURE EXTRACTION
+            PHASE 5: FEATURE EXTRACTION
                        |
-                  TF-IDF
+                     TF-IDF
                        |
                 Convert Text into
                 Numerical Vectors
                        |
                        ▼
-          PHASE 6: MODEL TRAINING
+             PHASE 6: MODEL TRAINING
                        |
           ┌────────────┼────────────┐
           ▼            ▼            ▼
@@ -259,17 +259,17 @@ Through this project, I aim to gain practical experience in:
           └────────────┼────────────┘
                        |
                        ▼
-              Model Comparison
+                Model Comparison
                        |
                        ▼
-          Best Model: Logistic Regression
+            Best Model: Logistic Regression
                        |
                        ▼
-          PHASE 7: MODEL EVALUATION
+              PHASE 7: MODEL EVALUATION
                        |
-               • Accuracy
-               • Precision
-               • Recall
+                   • Accuracy
+                   • Precision
+                   • Recall
                • F1 Score
                • Classification Report
                • Confusion Matrix
