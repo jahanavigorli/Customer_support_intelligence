@@ -295,4 +295,4 @@ Through this project, I aim to gain practical experience in:
       Prediction   Predictions    Bar Chart
                        |
                        ▼
-                SUPPORTIQ APP
+                   SUPPORTIQ APP
