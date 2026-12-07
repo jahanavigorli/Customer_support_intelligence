@@ -206,28 +206,28 @@ Through this project, I aim to gain practical experience in:
                        ▼
           PHASE 3: TEXT PREPROCESSING
                        |
-                 Raw Messages
+                  Raw Messages
                        |
                        ▼
-               Text Lowercasing
+                Text Lowercasing
                        |
                        ▼
                  Text Cleaning
                        |
                        ▼
-                 Tokenization
+                  Tokenization
                        |
                        ▼
-               Stopword Removal
+                Stopword Removal
                        |
                        ▼
-                   Stemming
+                    Stemming
                        |
                        ▼
                   Lemmatization
                        |
                        ▼
-               Processed Text Data
+                Processed Text Data
                        |
                        ▼
             PHASE 4: DATASET SPLITTING
