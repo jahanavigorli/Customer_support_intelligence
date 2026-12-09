@@ -22,7 +22,7 @@ The main goals of this project are:
 - Reduce the manual effort involved in sorting customer support requests.
 - Gain practical experience in developing an end-to-end AI/ML project.
 
-This project also helps me strengthen my understanding of Python, NLP, Machine Learning, and model evaluation.
+This project also helps me strengthen my understanding of Python, Natural Language Processing(NLP), Machine Learning, and model evaluation.
 
 ## 3. What Does SupportIQ Do?
 
