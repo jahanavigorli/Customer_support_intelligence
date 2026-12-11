@@ -10,7 +10,7 @@ Handling these messages manually can take time and effort.
 
 SupportIQ aims to make this process easier by using Machine Learning and Natural Language Processing (NLP) to automatically understand customer messages and identify their categories and intents.
 
-## 2. Why Am I Building This Project?
+## 2. Why Am I Building This Project ?
 
 I am building SupportIQ to explore how Artificial Intelligence and Machine Learning can solve real-world business problems.
 
